@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#07111f"/>
+  <rect x="80" y="80" width="1040" height="640" rx="24" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/>
+  <rect x="140" y="150" width="320" height="110" rx="18" fill="#2563eb"/>
+  <text x="300" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">OFFER LETTER</text>
+  <text x="140" y="330" font-family="Arial, sans-serif" font-size="30" fill="#f8fbff">Axlero Technologies</text>
+  <text x="140" y="380" font-family="Arial, sans-serif" font-size="24" fill="#9fb1c8">Internship Offer Confirmation</text>
+  <text x="140" y="430" font-family="Arial, sans-serif" font-size="22" fill="#9fb1c8">Position: UI/UX Designer Intern</text>
+  <line x1="140" y1="520" x2="460" y2="520" stroke="#38bdf8" stroke-width="3"/>
+  <text x="140" y="565" font-family="Arial, sans-serif" font-size="20" fill="#9fb1c8">Approved for internship onboarding</text>
+</svg>

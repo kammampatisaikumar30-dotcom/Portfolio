@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#07111f"/>
+  <rect x="80" y="80" width="1040" height="640" rx="24" fill="#0f172a" stroke="#22d3ee" stroke-width="3"/>
+  <rect x="140" y="150" width="260" height="110" rx="18" fill="#0ea5e9"/>
+  <text x="270" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">CERTIFICATE</text>
+  <text x="140" y="330" font-family="Arial, sans-serif" font-size="30" fill="#f8fbff">Axlero Technologies</text>
+  <text x="140" y="380" font-family="Arial, sans-serif" font-size="24" fill="#9fb1c8">UI/UX Designer Internship</text>
+  <text x="140" y="430" font-family="Arial, sans-serif" font-size="22" fill="#9fb1c8">Completion verified by the portfolio team</text>
+  <line x1="140" y1="520" x2="460" y2="520" stroke="#22d3ee" stroke-width="3"/>
+  <text x="140" y="565" font-family="Arial, sans-serif" font-size="20" fill="#9fb1c8">Signed by Saikumar Kammampati</text>
+</svg>
