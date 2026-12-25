@@ -1,6 +1,6 @@
 ﻿import React from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
-import { Github, ExternalLink } from 'lucide-react'
+import { Github, Code2, ExternalLink } from 'lucide-react'
 import ProjectPreview from './ProjectPreview'
 
 function ProjectLink({ url, icon: Icon, label, name }) {
@@ -32,7 +32,8 @@ export default function ProjectCard({ project }) {
         </ul>
         <div className="featured-actions">
           <ProjectLink url={github} icon={Github} name={name} label="GitHub" />
-          <ProjectLink url={demo} icon={ExternalLink} name={name} label="Live Demo" />
+          <ProjectLink url={github && github + '/tree/main'} icon={Code2} name={name} label="View Code" />
+          {demo && <ProjectLink url={demo} icon={ExternalLink} name={name} label="Live Demo" />}
         </div>
       </div>
     </motion.article>
