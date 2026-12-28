@@ -11,7 +11,7 @@ for (const [name, fallback] of Object.entries(defaults)) {
 
 // Let Vite bundle imported assets. Only copy files referenced by public URL.
 await build({ base: '/', build: { copyPublicDir: false } })
-await copyFile('public/Saikumar_SDE.pdf', 'dist/Saikumar_SDE.pdf')
+await copyFile('public/Saikumar_SDE1.pdf', 'dist/Saikumar_SDE1.pdf')
 for (const [folder, extension] of [['certs', '.png'], ['logos', '.svg'], ['projects', '.jpg']]) {
   await mkdir('dist/' + folder, { recursive: true })
   for (const file of await readdir('public/' + folder)) {

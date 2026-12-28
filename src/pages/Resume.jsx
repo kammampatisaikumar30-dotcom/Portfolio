@@ -162,7 +162,7 @@ design, backend development, REST APIs, and machine-learning workflows.
           }}
         >
           <iframe
-            src="/Saikumar_SDE.pdf"
+            src="/Saikumar_SDE1.pdf"
             title="Kammampati Saikumar Software Developer Resume"
             style={{
               width: "100%",
@@ -175,7 +175,7 @@ design, backend development, REST APIs, and machine-learning workflows.
 
         {/* Download Button */}
         <motion.a
-          href="/Saikumar_SDE.pdf"
+          href="/Saikumar_SDE1.pdf"
           download
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
